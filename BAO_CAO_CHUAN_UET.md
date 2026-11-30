@@ -262,7 +262,7 @@ Ngoài phần Mở đầu, Kết luận, Phụ lục và Tài liệu tham khảo
 - **Chương 2. Thiết kế vi kiến trúc và các khối phần cứng RTL:** Phân tích chi tiết kiến trúc phân cấp từ module `top.sv`, `arm.sv` xuống từng khối trong Control Unit (`decode`, `maindec`, `aludec`, `pclogic`, `condlogic`, `condcheck`), Datapath (`regfile`, `shifter`, `extend`, `alu`, các bộ cộng và bộ dồn kênh), hai khối bộ nhớ (`imem`, `dmem`), cũng như đường đi tín hiệu cho từng nhóm lệnh và mô hình đường trễ tới hạn.
 - **Chương 3. Xây dựng kịch bản kiểm thử và mô phỏng trên ModelSim:** Mô tả chương trình hợp ngữ kiểm thử 21 lệnh, cơ chế tự kiểm tra của `testbench.sv`, tập lệnh tự động `run_sim.do`, phân tích chi tiết dạng sóng qua từng chu kỳ (từ lúc reset đến khi PASS ở chu kỳ 16 tại mốc `175 ns`) và đánh giá trung thực phạm vi bao phủ kiểm thử.
 - **Chương 4. Tổng hợp phần cứng, phân tích Netlist và đánh giá định thời trên FPGA:** Phân tích sơ đồ RTL Viewer, thống kê tài nguyên sử dụng thực tế sau bước Analysis & Synthesis (`5.395 LEs`) và bước Fitter (`4.056 LEs`), lý giải nguyên nhân không suy diễn Block RAM M9K và tối ưu thanh ghi cờ, trình bày kết quả đo tần số cực đại $F_{max}$ từ Timing Analyzer ($44,38\text{ MHz}$ tại Slow 1200mV 85C) và đối chiếu khách quan với ước lượng lý thuyết ban đầu.
-- **Chương 5. Quản lý mã nguồn, hướng dẫn tái lập và hướng phát triển:** Trình bày cấu trúc kho lưu trữ trên GitHub, hướng dẫn chạy mô phỏng và tổng hợp lại dự án, hướng dẫn chụp bổ sung các hình ảnh chi tiết còn thiếu và đề xuất các hướng hoàn thiện thực nghiệm tiếp theo.
+- **Chương 5. Quản lý mã nguồn, hướng dẫn tái lập và hướng phát triển:** Trình bày cấu trúc kho lưu trữ trên GitHub, hướng dẫn chạy mô phỏng và tổng hợp lại dự án, danh mục hình ảnh minh họa đã tích hợp và đề xuất các hướng hoàn thiện thực nghiệm tiếp theo.
 ---
 
 # Chương 1. Tổng quan đề tài và cơ sở lý thuyết kiến trúc ARM
@@ -869,7 +869,7 @@ Bảng 5.1. Cấu trúc thư mục và tệp tin chính của dự án
 | `src/` | 20 tệp RTL SystemVerilog (`top.sv`, `arm.sv`, `controller.sv`, `datapath.sv`, `shifter.sv`, `alu.sv`, ...) | Toàn bộ mã nguồn phần cứng tổng hợp được |
 | `sim/` | `testbench.sv`, `run_sim.do`, `memfile.dat`, `generate_memfile.py` | Môi trường kiểm thử ModelSim và sinh mã máy |
 | `quartus/` | `arm_single_cycle.qpf`, `arm_single_cycle.qsf`, `memfile.dat` | Cấu hình dự án Quartus Prime (các file build tạm trong `db/`, `output_files/` được bỏ qua qua `.gitignore`) |
-| `docs/images/` | 12 tệp ảnh PNG (`arm_instruction_formats.png`, `arch_harvard_top.png`, `rtl_controller.png`, `rtl_shifter.png`, `rtl_alu.png`, `rtl_viewer_top.png`, `rtl_datapath_shifter.png`, `quartus_flow_summary.png`, `modelsim_*.png`) | Hình ảnh khuôn dạng mã lệnh, kiến trúc, Netlist RTL, báo cáo tổng hợp và dạng sóng |
+| `docs/images/` | 13 tệp ảnh PNG (`arm_instruction_formats.png`, `arch_harvard_top.png`, `rtl_controller.png`, `rtl_shifter.png`, `rtl_alu.png`, `rtl_viewer_top.png`, `rtl_datapath_shifter.png`, `quartus_flow_summary.png`, `quartus_fitter_fmax.png`, `modelsim_*.png`) | Đủ 13/13 hình ảnh khuôn dạng mã lệnh, kiến trúc, Netlist RTL, báo cáo tổng hợp và dạng sóng |
 | `docs/quartus_reports/` | 7 tệp báo cáo văn bản (`.flow.rpt`, `.map.rpt`/`.summary`, `.fit.rpt`/`.summary`, `.sta.rpt`/`.summary`) | Kết quả biên dịch đầy đủ từ Intel Quartus Prime trên máy cục bộ |
 | Thư mục gốc | `README.md`, `REPORT_TEMPLATE.md`, `BAO_CAO_CHUAN_UET.md`, `24022854_NguyenTienDat_BaoCao_ChuanUET.docx`, `24022854_NguyenTienDat_BaoCaoCuoiKi_SingleCycleProcesser.pdf`, `memfile.dat`, `.gitignore` | Tài liệu dự án, báo cáo kỹ thuật và tệp mã máy gốc |
 
@@ -890,15 +890,27 @@ Về quá trình phát triển được ghi nhận trong lịch sử commit trê
 - Bước 2: Nhấn **Start Compilation** (`Ctrl + L`) để chạy tuần tự các bước *Analysis & Synthesis*, *Fitter*, *Assembler* và *Timing Analyzer*.
 - Bước 3: Sau khi biên dịch xong, xem sơ đồ Netlist tại **Tools $\rightarrow$ Netlist Viewers $\rightarrow$ RTL Viewer**; mở báo cáo tổng hợp bằng phím tắt `Ctrl + R` (hoặc **Processing $\rightarrow$ Compilation Report**), xem bảng tài nguyên tại mục **Flow Summary** và thông số tần số cực đại tại mục **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary**.
 
-## 5.3. Hướng dẫn lấy bổ sung hình ảnh chưa có trong kho lưu trữ
+## 5.3. Tổng hợp danh mục hình ảnh minh họa đã tích hợp trong báo cáo
 
-Đối với hình minh họa duy nhất còn đánh dấu `[CHÈN HÌNH 4.4: ...]` chưa có tệp ảnh sẵn trong `docs/images/`, người thực hiện có thể chụp bổ sung chỉ trong vài phút theo hướng dẫn ở Bảng 5.2.
+Toàn bộ **13/13 hình minh họa** từ Hình 1.1 đến Hình 4.4 đều đã có tệp ảnh PNG thực tế trong thư mục `docs/images/` và được nhúng đầy đủ vào bản báo cáo Word (`24022854_NguyenTienDat_BaoCao_ChuanUET.docx`), được thống kê tại Bảng 5.2.
 
-Bảng 5.2. Hướng dẫn chụp bổ sung hình ảnh còn thiếu từ Intel Quartus Prime
+Bảng 5.2. Danh mục đầy đủ 13 hình ảnh minh họa trong kho lưu trữ `docs/images/`
 
-| Ký hiệu hình | Mô tả nội dung hình cần bổ sung | Thao tác lấy ảnh chi tiết trên công cụ |
+| Ký hiệu hình | Tệp ảnh tương ứng (`docs/images/`) | Nội dung và nguồn trích xuất |
 | :---: | :--- | :--- |
-| **Hình 4.4** | Ảnh chụp *Flow Summary* (sau *Fitter* 4.056 LEs) và *Slow 1200mV 85C Fmax Summary* ($44,38\text{ MHz}$) | Mở dự án `quartus/arm_single_cycle.qpf`, nhấn `Ctrl + R` (hoặc **Processing $\rightarrow$ Compilation Report**) để mở báo cáo biên dịch ngày 25/11/2026: bấm **Flow Summary** chụp nửa trên, sau đó ở cây **Table of Contents** bên trái mở **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary** để chụp bảng hiển thị `44.38 MHz` và ghép hai khung hoặc đặt cạnh nhau. |
+| **Hình 1.1** | `arm_instruction_formats.png` | Sơ đồ khuôn dạng mã lệnh 32-bit ARMv4 khớp với mã nguồn RTL |
+| **Hình 2.1** | `arch_harvard_top.png` | Sơ đồ kiến trúc tổng thể Harvard kết nối `top`, `imem`, `dmem`, `arm` |
+| **Hình 2.2** | `rtl_controller.png` | Ảnh chụp RTL Viewer khối `controller:c` (bung `decode:dec` và `condlogic:cl`) |
+| **Hình 2.3** | `rtl_shifter.png` | Ảnh chụp RTL Viewer chi tiết khối Barrel Shifter `shifter:sh` |
+| **Hình 2.4** | `rtl_alu.png` | Ảnh chụp RTL Viewer chi tiết khối `alu:alu_inst` và mạch tạo cờ NZCV |
+| **Hình 3.1** | `modelsim_wave_full.png` | Dạng sóng mô phỏng toàn cảnh 16 chu kỳ trên ModelSim (`0`–`175 ns`) |
+| **Hình 3.2** | `modelsim_wave_shifter.png` | Dạng sóng phóng to kiểm tra Barrel Shifter (`LSL #2`, `LSR #1`) |
+| **Hình 3.3** | `modelsim_wave_memory.png` | Dạng sóng phóng to kiểm tra truy xuất `dmem` (`STR`/`LDR`) |
+| **Hình 3.4** | `modelsim_transcript_pass.png` | Cửa sổ Transcript ModelSim xác thực `ALL TESTS PASSED!` ở `175 ns` |
+| **Hình 4.1** | `rtl_viewer_top.png` | Ảnh chụp RTL Viewer cấp đỉnh `top` sau tổng hợp trên Quartus Prime |
+| **Hình 4.2** | `rtl_datapath_shifter.png` | Ảnh chụp RTL Viewer chi tiết `datapath:dp` thể hiện vị trí `shifter:sh` |
+| **Hình 4.3** | `quartus_flow_summary.png` | Báo cáo *Flow Summary* sau bước *Analysis & Synthesis* (`5.395 LEs`) |
+| **Hình 4.4** | `quartus_fitter_fmax.png` | Báo cáo *Flow Summary* sau *Fitter* (`4.056 LEs`) và *Fmax Summary* (`44,38 MHz`) |
 
 *(Khuyến nghị thêm: Nếu muốn chèn ảnh minh họa trang bìa theo Phụ lục 01, có thể tải logo chính thức của Trường Đại học Công nghệ - ĐHQGHN từ cổng thông tin của Nhà trường và chèn vào vị trí Logo trên Trang bìa và Trang phụ bìa).*
 
