@@ -869,7 +869,7 @@ Bảng 5.1. Cấu trúc thư mục và tệp tin chính của dự án
 | `src/` | 20 tệp RTL SystemVerilog (`top.sv`, `arm.sv`, `controller.sv`, `datapath.sv`, `shifter.sv`, `alu.sv`, ...) | Toàn bộ mã nguồn phần cứng tổng hợp được |
 | `sim/` | `testbench.sv`, `run_sim.do`, `memfile.dat`, `generate_memfile.py` | Môi trường kiểm thử ModelSim và sinh mã máy |
 | `quartus/` | `arm_single_cycle.qpf`, `arm_single_cycle.qsf`, `memfile.dat` | Cấu hình dự án Quartus Prime (các file build tạm trong `db/`, `output_files/` được bỏ qua qua `.gitignore`) |
-| `docs/images/` | 9 tệp ảnh PNG (`arm_instruction_formats.png`, `arch_harvard_top.png`, `rtl_*.png`, `quartus_flow_summary.png`, `modelsim_*.png`) | Hình ảnh khuôn dạng mã lệnh, kiến trúc, Netlist RTL, báo cáo tổng hợp và dạng sóng |
+| `docs/images/` | 12 tệp ảnh PNG (`arm_instruction_formats.png`, `arch_harvard_top.png`, `rtl_controller.png`, `rtl_shifter.png`, `rtl_alu.png`, `rtl_viewer_top.png`, `rtl_datapath_shifter.png`, `quartus_flow_summary.png`, `modelsim_*.png`) | Hình ảnh khuôn dạng mã lệnh, kiến trúc, Netlist RTL, báo cáo tổng hợp và dạng sóng |
 | `docs/quartus_reports/` | 7 tệp báo cáo văn bản (`.flow.rpt`, `.map.rpt`/`.summary`, `.fit.rpt`/`.summary`, `.sta.rpt`/`.summary`) | Kết quả biên dịch đầy đủ từ Intel Quartus Prime trên máy cục bộ |
 | Thư mục gốc | `README.md`, `REPORT_TEMPLATE.md`, `BAO_CAO_CHUAN_UET.md`, `24022854_NguyenTienDat_BaoCao_ChuanUET.docx`, `24022854_NguyenTienDat_BaoCaoCuoiKi_SingleCycleProcesser.pdf`, `memfile.dat`, `.gitignore` | Tài liệu dự án, báo cáo kỹ thuật và tệp mã máy gốc |
 
@@ -888,20 +888,17 @@ Về quá trình phát triển được ghi nhận trong lịch sử commit trê
 **2. Tái lập tổng hợp và phân tích định thời trên Quartus Prime:**
 - Bước 1: Mở tệp dự án `quartus/arm_single_cycle.qpf` bằng **Intel Quartus Prime 20.1.0 Lite Edition**.
 - Bước 2: Nhấn **Start Compilation** (`Ctrl + L`) để chạy tuần tự các bước *Analysis & Synthesis*, *Fitter*, *Assembler* và *Timing Analyzer*.
-- Bước 3: Sau khi biên dịch xong, xem sơ đồ Netlist tại **Tools $\rightarrow$ Netlist Viewers $\rightarrow$ RTL Viewer**, xem bảng tài nguyên tại tab **Flow Summary** và thông số tần số cực đại tại mục **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary**.
+- Bước 3: Sau khi biên dịch xong, xem sơ đồ Netlist tại **Tools $\rightarrow$ Netlist Viewers $\rightarrow$ RTL Viewer**; mở báo cáo tổng hợp bằng phím tắt `Ctrl + R` (hoặc **Processing $\rightarrow$ Compilation Report**), xem bảng tài nguyên tại mục **Flow Summary** và thông số tần số cực đại tại mục **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary**.
 
 ## 5.3. Hướng dẫn lấy bổ sung hình ảnh chưa có trong kho lưu trữ
 
-Đối với bốn hình minh họa còn đánh dấu `[CHÈN HÌNH x.y: ...]` chưa có tệp ảnh sẵn trong `docs/images/`, người thực hiện có thể bổ sung đầy đủ chỉ trong vài phút bằng các thao tác liệt kê ở Bảng 5.2.
+Đối với hình minh họa duy nhất còn đánh dấu `[CHÈN HÌNH 4.4: ...]` chưa có tệp ảnh sẵn trong `docs/images/`, người thực hiện có thể chụp bổ sung chỉ trong vài phút theo hướng dẫn ở Bảng 5.2.
 
-Bảng 5.2. Danh sách các hình ảnh cần chụp bổ sung và thao tác thực hiện chi tiết
+Bảng 5.2. Hướng dẫn chụp bổ sung hình ảnh còn thiếu từ Intel Quartus Prime
 
 | Ký hiệu hình | Mô tả nội dung hình cần bổ sung | Thao tác lấy ảnh chi tiết trên công cụ |
 | :---: | :--- | :--- |
-| **Hình 2.2** | Sơ đồ RTL Viewer chi tiết khối điều khiển `controller:c` | Trong Quartus Prime, mở **Tools $\rightarrow$ Netlist Viewers $\rightarrow$ RTL Viewer**. Nhấp vào dấu `+` của khối `arm:arm_core`, sau đó **nhấp đúp chuột trái** vào khối xanh `controller:c` ở góc phải. Phóng to vừa màn hình (bấm biểu tượng kính lúp/Fit Window) sao cho nhìn rõ `decode:dec` (`maindec`, `aludec`, `pclogic`) và `condlogic:cl` (`flagreg1`, `flagreg0`, `condcheck`, 3 cổng AND), rồi dùng *Windows Snipping Tool* (`Win + Shift + S`) chụp lại. |
-| **Hình 2.3** | Sơ đồ RTL Viewer chi tiết khối Barrel Shifter `shifter:sh` | Tiếp tục từ giao diện RTL Viewer của `arm:arm_core` $\rightarrow$ mở rộng `datapath:dp` $\rightarrow$ **nhấp đúp chuột trái** vào khối `shifter:sh` ở phía trên cùng. Phóng to vừa màn hình để thấy rõ `Add0`, khối dịch, cột 32 cổng OR và cột 32 MUX bên phải rồi chụp bằng `Win + Shift + S`. |
-| **Hình 2.4** | Sơ đồ RTL Viewer chi tiết khối `alu:alu_inst` | Từ giao diện RTL Viewer của `datapath:dp`, **nhấp đúp chuột trái** vào khối `alu:alu_inst`. Điều chỉnh thu phóng để nhìn rõ bộ MUX `condinvb`, hai bộ cộng `Add0`/`Add1`, mạch chọn phép toán và mạch sinh 4 cờ `N, Z, C, V` (`Equal0`, `carry`, `overflow~0/1/2`), sau đó chụp màn hình. |
-| **Hình 4.4** | Ảnh chụp *Flow Summary* (sau *Fitter* 4.056 LEs) và *Slow 1200mV 85C Fmax Summary* ($44,38\text{ MHz}$) | Mở dự án `quartus/arm_single_cycle.qpf`, sau khi đã chạy **Start Compilation** thành công (bản 25/11/2026), mở tab **Compilation Report $\rightarrow$ Flow Summary** chụp nửa trên, sau đó mở cây thư mục bên trái tới **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary** để chụp bảng hiển thị `44.38 MHz` và ghép hai khung hoặc đặt cạnh nhau. |
+| **Hình 4.4** | Ảnh chụp *Flow Summary* (sau *Fitter* 4.056 LEs) và *Slow 1200mV 85C Fmax Summary* ($44,38\text{ MHz}$) | Mở dự án `quartus/arm_single_cycle.qpf`, nhấn `Ctrl + R` (hoặc **Processing $\rightarrow$ Compilation Report**) để mở báo cáo biên dịch ngày 25/11/2026: bấm **Flow Summary** chụp nửa trên, sau đó ở cây **Table of Contents** bên trái mở **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary** để chụp bảng hiển thị `44.38 MHz` và ghép hai khung hoặc đặt cạnh nhau. |
 
 *(Khuyến nghị thêm: Nếu muốn chèn ảnh minh họa trang bìa theo Phụ lục 01, có thể tải logo chính thức của Trường Đại học Công nghệ - ĐHQGHN từ cổng thông tin của Nhà trường và chèn vào vị trí Logo trên Trang bìa và Trang phụ bìa).*
 
