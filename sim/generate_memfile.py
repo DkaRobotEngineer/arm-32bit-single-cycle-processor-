@@ -1,3 +1,5 @@
+import os
+
 # Assembler script to generate memfile.dat for ARM Single-Cycle Processor
 # Instructions:
 # 0x00: SUB R0, R0, R0             -> R0 = 0
@@ -45,7 +47,8 @@ def encode_branch(cond, cur_pc, target_pc):
     # offset = (target_pc - (cur_pc + 8)) >> 2
     offset = (target_pc - (cur_pc + 8)) >> 2
     offset24 = offset & 0x00FFFFFF
-    val = (cond << 28) | (2 << 26) | (5 << 24) | offset24 # 5 << 24 is 1010 in bits 27..24 -> Op=10, 1L=10
+    # bits[27:24] = 4'b1010 (Op=10, bit25=1, L=0) -> 0xA << 24
+    val = (cond << 28) | (0xA << 24) | offset24
     return val
 
 COND_AL = 0xE # 1110
@@ -101,19 +104,19 @@ instructions.append((0x4C, encode_mem(COND_AL, 0, 0, 1, 84), "STR R1, [R0, #84]"
 # 0x50: B 0x50
 instructions.append((0x50, encode_branch(COND_AL, 0x50, 0x50), "B 0x50 (loop)"))
 
-lines = []
-for pc, code, asm in instructions:
-    hex_str = f"{code:08x}"
-    lines.append(f"{hex_str} // 0x{pc:02x}: {asm}")
+lines = [f"{code:08x}" for _, code, _ in instructions]
 
-output_path = r"C:\Users\nguye\.gemini\antigravity\scratch\arm_single_cycle\sim\memfile.dat"
-with open(output_path, "w") as f:
-    for line in lines:
-        f.write(line + "\n")
+sim_dir = os.path.dirname(os.path.abspath(__file__))
+root_dir = os.path.dirname(sim_dir)
+output_paths = [
+    os.path.join(sim_dir, "memfile.dat"),
+    os.path.join(root_dir, "memfile.dat"),
+    os.path.join(root_dir, "quartus", "memfile.dat"),
+]
 
-# Also copy to root and quartus dirs for ModelSim / Quartus easy loading
-with open(r"C:\Users\nguye\.gemini\antigravity\scratch\arm_single_cycle\memfile.dat", "w") as f:
-    for line in lines:
-        f.write(line + "\n")
+for path in output_paths:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        for line in lines:
+            f.write(line + "\n")
 
-print(f"Generated {len(lines)} instructions into {output_path}")
+print(f"Generated {len(lines)} instructions into {output_paths[0]}")

@@ -16,16 +16,16 @@
 
 <br>
 
-**Nguyễn Tiến Đạt**
+**Nguyễn Tiến Đạt**  
+**MSSV: 24022854**
 
 <br>
 
-# THIẾT KẾ VÀ HIỆN THỰC BỘ VI XỬ LÝ SINGLE-CYCLE ARM 32-BIT TÍCH HỢP BARREL SHIFTER TRÊN FPGA INTEL MAX 10
+# THIẾT KẾ, MÔ PHỎNG VÀ TỔNG HỢP BỘ VI XỬ LÝ SINGLE-CYCLE ARM 32-BIT TÍCH HỢP BARREL SHIFTER TRÊN FPGA INTEL MAX 10
 
 <br>
 
-**ĐỒ ÁN TỐT NGHIỆP ĐẠI HỌC HỆ CHÍNH QUY**  
-*(Ghi chú sử dụng: Tuân thủ mẫu Phụ lục 01 Quy định trình bày ĐATN của Trường ĐHCN; khi nộp cho học phần Thiết kế số và Vi xử lý - ELT3290, có thể đổi dòng tiêu đề loại văn bản thành "BÁO CÁO CUỐI KỲ HỌC PHẦN THIẾT KẾ SỐ VÀ VI XỬ LÝ (ELT3290)")*
+**BÁO CÁO CUỐI KỲ HỌC PHẦN THIẾT KẾ SỐ VÀ VI XỬ LÝ (ELT3290)**
 
 **Ngành: Kỹ thuật Robot**
 
@@ -46,15 +46,16 @@
 
 <br>
 
-**Nguyễn Tiến Đạt**
+**Nguyễn Tiến Đạt**  
+**MSSV: 24022854**
 
 <br>
 
-# THIẾT KẾ VÀ HIỆN THỰC BỘ VI XỬ LÝ SINGLE-CYCLE ARM 32-BIT TÍCH HỢP BARREL SHIFTER TRÊN FPGA INTEL MAX 10
+# THIẾT KẾ, MÔ PHỎNG VÀ TỔNG HỢP BỘ VI XỬ LÝ SINGLE-CYCLE ARM 32-BIT TÍCH HỢP BARREL SHIFTER TRÊN FPGA INTEL MAX 10
 
 <br>
 
-**ĐỒ ÁN TỐT NGHIỆP ĐẠI HỌC HỆ CHÍNH QUY**
+**BÁO CÁO CUỐI KỲ HỌC PHẦN THIẾT KẾ SỐ VÀ VI XỬ LÝ (ELT3290)**
 
 **Ngành: Kỹ thuật Robot**
 
@@ -62,9 +63,9 @@
 
 <br>
 
-**Cán bộ hướng dẫn:** PGS.TS. Phạm Ngọc Quang *(ký tên)*
+**Cán bộ hướng dẫn:** PGS.TS. Phạm Ngọc Quang
 
-**Cán bộ đồng hướng dẫn:** KS. Đỗ Đình Minh *(ký tên)*
+**Cán bộ đồng hướng dẫn:** KS. Đỗ Đình Minh
 
 <br>
 
@@ -84,7 +85,7 @@
 
 </div>
 
-**Tóm tắt:** Trong lĩnh vực thiết kế số và kỹ thuật robot, làm chủ kiến trúc bộ xử lý ở mức chuyển giao thanh ghi là cơ sở quan trọng để xây dựng các hệ thống điều khiển nhúng. Đề tài này trình bày quá trình thiết kế, mô phỏng chức năng và tổng hợp phần cứng bộ vi xử lý ARM 32-bit kiến trúc đơn chu kỳ bằng ngôn ngữ SystemVerilog chuẩn IEEE 1800-2017 trên FPGA Intel MAX 10 mã 10M50DAF484C7G. Hệ thống áp dụng kiến trúc Harvard gồm nhân xử lý tách biệt khối điều khiển và đường truyền dữ liệu, kết nối với bộ nhớ lệnh và bộ nhớ dữ liệu đều có dung lượng 64 từ 32-bit theo cơ chế căn chỉnh địa chỉ 4 byte. Tập lệnh cốt lõi hỗ trợ các phép toán ADD, SUB, AND, ORR, truy xuất bộ nhớ LDR, STR và rẽ nhánh B, đồng thời bộ giải mã ALU bổ sung lệnh so sánh CMP. Đường truyền dữ liệu tích hợp khối mở rộng Barrel Shifter 32-bit hỗ trợ bốn chế độ dịch bit tổ hợp gồm dịch trái logic, dịch phải logic, dịch phải số học và xoay vòng phải. Khối logic điều kiện thực hiện kiểm tra đầy đủ mười bốn mã điều kiện ARM cùng chế độ mặc định dựa trên bốn cờ trạng thái âm, bằng không, nhớ và tràn nhằm khống chế an toàn việc ghi thanh ghi, bộ nhớ và bộ đếm chương trình. Kết quả mô phỏng ModelSim bằng chương trình kiểm thử tự động 21 lệnh xác nhận vi xử lý thực thi đúng chuỗi phép tính, dịch LSL, LSR, rẽ nhánh BEQ và truy xuất bộ nhớ, đạt kết quả thành công tại chu kỳ 16 lúc 175 ns. Tổng hợp trên Intel Quartus Prime đạt 0 lỗi, 0 chốt ngoài ý muốn, sử dụng 4.056 phần tử logic sau đặt và đi dây, tần số cực đại 44,38 MHz tại mô hình Slow 1200mV 85C. Báo cáo đồng thời chỉ rõ giới hạn chưa kiểm thử chế độ ASR, ROR, lệnh CMP và chưa gán chân thực nghiệm trên bo mạch DE10-Lite.
+Trong lĩnh vực thiết kế số và kỹ thuật robot, làm chủ kiến trúc bộ xử lý ở mức chuyển giao thanh ghi là cơ sở quan trọng để xây dựng các hệ thống điều khiển nhúng. Đề tài này trình bày quá trình thiết kế, mô phỏng chức năng và tổng hợp phần cứng bộ vi xử lý ARM 32-bit kiến trúc đơn chu kỳ bằng ngôn ngữ SystemVerilog chuẩn IEEE 1800-2017 trên FPGA Intel MAX 10 mã 10M50DAF484C7G. Hệ thống áp dụng kiến trúc Harvard gồm nhân xử lý tách biệt khối điều khiển và đường truyền dữ liệu, kết nối với bộ nhớ lệnh và bộ nhớ dữ liệu đều có dung lượng 64 từ 32-bit theo cơ chế căn chỉnh địa chỉ 4 byte. Tập lệnh cốt lõi hỗ trợ các phép toán ADD, SUB, AND, ORR, truy xuất bộ nhớ LDR, STR và rẽ nhánh B, đồng thời bộ giải mã ALU bổ sung lệnh so sánh CMP. Đường truyền dữ liệu tích hợp khối mở rộng Barrel Shifter 32-bit hỗ trợ bốn chế độ dịch bit tổ hợp gồm dịch trái logic, dịch phải logic, dịch phải số học và xoay vòng phải. Khối logic điều kiện thực hiện kiểm tra đầy đủ mười bốn mã điều kiện ARM cùng chế độ mặc định dựa trên bốn cờ trạng thái âm, bằng không, nhớ và tràn nhằm khống chế an toàn việc ghi thanh ghi, bộ nhớ và bộ đếm chương trình. Kết quả mô phỏng ModelSim bằng chương trình kiểm thử tự động 21 lệnh xác nhận vi xử lý thực thi đúng chuỗi phép tính, dịch LSL, LSR, rẽ nhánh BEQ và truy xuất bộ nhớ, đạt kết quả thành công tại chu kỳ 16 lúc 175 ns. Tổng hợp trên Intel Quartus Prime đạt 0 lỗi, 0 chốt ngoài ý muốn, sử dụng 4.056 phần tử logic sau đặt và đi dây, tần số cực đại 44,38 MHz tại mô hình Slow 1200mV 85C. Báo cáo đồng thời chỉ rõ giới hạn chưa kiểm thử chế độ ASR, ROR, lệnh CMP và chưa gán chân thực nghiệm trên bo mạch DE10-Lite.
 
 ***Từ khóa:*** Vi xử lý ARM 32-bit, Kiến trúc đơn chu kỳ, Barrel Shifter, SystemVerilog.
 
@@ -104,7 +105,7 @@ Tôi xin cam đoan toàn bộ nội dung, mã nguồn phần cứng SystemVerilo
 
 <div align="right">
 
-*Hà Nội, ngày [CẦN BỔ SUNG: ...] tháng [CẦN BỔ SUNG: ...] năm 2026*  
+*Hà Nội, ngày 25 tháng 11 năm 2026*  
 **Sinh viên thực hiện**  
 *(Ký và ghi rõ họ tên)*  
 
@@ -129,60 +130,107 @@ Tôi xin cam đoan toàn bộ nội dung, mã nguồn phần cứng SystemVerilo
 * **TÓM TẮT** ..................................................................................... [Trang đầu]
 * **LỜI CAM ĐOAN** ............................................................................ [Trang đầu]
 * **DANH MỤC CÁC KÝ HIỆU VÀ CHỮ VIẾT TẮT** ............................... [Trang đầu]
-* **MỞ ĐẦU** ...................................................................................... [CẦN BỔ SUNG: số trang]
-* **Chương 1. Tổng quan đề tài và cơ sở lý thuyết kiến trúc ARM** ........... [CẦN BỔ SUNG: số trang]
-  * 1.1. Giới thiệu chung về vi xử lý RISC và kiến trúc ARMv4 ................. [CẦN BỔ SUNG: số trang]
-    * 1.1.1. Đặc trưng tập lệnh RISC và kiến trúc Load/Store .................... [CẦN BỔ SUNG: số trang]
-    * 1.1.2. Tổ chức bộ nhớ kiến trúc Harvard và quy tắc căn chỉnh 4 byte ... [CẦN BỔ SUNG: số trang]
-    * 1.1.3. Cơ chế thực thi có điều kiện và vai trò thanh ghi R15 ............ [CẦN BỔ SUNG: số trang]
-  * 1.2. Kiến trúc vi xử lý đơn chu kỳ và định dạng tập lệnh hỗ trợ .......... [CẦN BỔ SUNG: số trang]
-    * 1.2.1. Chu trình thực thi lệnh đơn chu kỳ ($CPI = 1$) ..................... [CẦN BỔ SUNG: số trang]
-    * 1.2.2. Định dạng mã lệnh 32-bit của các nhóm lệnh hỗ trợ ................ [CẦN BỔ SUNG: số trang]
-  * 1.3. Ngôn ngữ thiết kế phần cứng, công cụ và phần cứng mục tiêu ......... [CẦN BỔ SUNG: số trang]
-    * 1.3.1. Ngôn ngữ mô tả phần cứng SystemVerilog (IEEE 1800-2017) ......... [CẦN BỔ SUNG: số trang]
-    * 1.3.2. Công cụ tổng hợp, mô phỏng và chip FPGA Intel MAX 10 ........... [CẦN BỔ SUNG: số trang]
-  * 1.4. Bài toán thiết kế và phạm vi hiện thực của dự án ..................... [CẦN BỔ SUNG: số trang]
-* **Chương 2. Thiết kế vi kiến trúc và các khối phần cứng RTL** ................ [CẦN BỔ SUNG: số trang]
-  * 2.1. Kiến trúc phân cấp hệ thống (`top.sv` và `arm.sv`) ................... [CẦN BỔ SUNG: số trang]
-    * 2.1.1. Giao tiếp cấp cao nhất giữa lõi vi xử lý và hai bộ nhớ ......... [CẦN BỔ SUNG: số trang]
-    * 2.1.2. Phân tách Khối điều khiển và Đường truyền dữ liệu ............... [CẦN BỔ SUNG: số trang]
-  * 2.2. Thiết kế Khối điều khiển (`controller.sv`) ........................... [CẦN BỔ SUNG: số trang]
-    * 2.2.1. Khối giải mã lệnh (`decode`, `maindec`, `aludec`, `pclogic`) ... [CẦN BỔ SUNG: số trang]
-    * 2.2.2. Thanh ghi cờ và khối kiểm tra 14 điều kiện (`condlogic`, `condcheck`) ... [CẦN BỔ SUNG: số trang]
-    * 2.2.3. Cơ chế khóa an toàn tín hiệu điều khiển (Signal Gating) ........ [CẦN BỔ SUNG: số trang]
-  * 2.3. Thiết kế Đường truyền dữ liệu (`datapath.sv`) ....................... [CẦN BỔ SUNG: số trang]
-    * 2.3.1. Bộ đếm chương trình và logic cập nhật PC (`flopr`, `adder`, `mux2`) ... [CẦN BỔ SUNG: số trang]
-    * 2.3.2. Tệp thanh ghi đa dụng `regfile.sv` và xử lý thanh ghi R15 ...... [CẦN BỔ SUNG: số trang]
-    * 2.3.3. Khối mở rộng hằng số tức thời `extend.sv` ........................ [CẦN BỔ SUNG: số trang]
-    * 2.3.4. Khối mở rộng Barrel Shifter 32-bit `shifter.sv` ................. [CẦN BỔ SUNG: số trang]
-    * 2.3.5. Đơn vị số học và logic `alu.sv` và logic tạo cờ NZCV ........... [CẦN BỔ SUNG: số trang]
-  * 2.4. Thiết kế hệ thống bộ nhớ và các phần tử nhớ (`imem`, `dmem`, `flopenr`) ... [CẦN BỔ SUNG: số trang]
-  * 2.5. Phân tích luồng thực thi từng nhóm lệnh và mô hình đường trễ tới hạn ... [CẦN BỔ SUNG: số trang]
-* **Chương 3. Xây dựng kịch bản kiểm thử và mô phỏng trên ModelSim** .......... [CẦN BỔ SUNG: số trang]
-  * 3.1. Chương trình kiểm thử hợp ngữ 21 lệnh (`memfile.dat`, `generate_memfile.py`) ... [CẦN BỔ SUNG: số trang]
-  * 3.2. Thiết kế Self-checking Testbench (`testbench.sv`) và kịch bản `run_sim.do` ... [CẦN BỔ SUNG: số trang]
-  * 3.3. Phân tích dạng sóng và kết quả mô phỏng từng giai đoạn .............. [CẦN BỔ SUNG: số trang]
-    * 3.3.1. Giai đoạn đặt lại hệ thống và xử lý số học/logic (Chu kỳ 1–7) .. [CẦN BỔ SUNG: số trang]
-    * 3.3.2. Giai đoạn kiểm thử khối Barrel Shifter (Chu kỳ 8–9) ............ [CẦN BỔ SUNG: số trang]
-    * 3.3.3. Giai đoạn cập nhật cờ trạng thái và rẽ nhánh `BEQ` (Chu kỳ 10–13) ... [CẦN BỔ SUNG: số trang]
-    * 3.3.4. Giai đoạn truy xuất `dmem` và xác thực PASS (Chu kỳ 14–16) ..... [CẦN BỔ SUNG: số trang]
-  * 3.4. Đánh giá mức độ bao phủ kiểm thử thực tế của Testbench ............. [CẦN BỔ SUNG: số trang]
-* **Chương 4. Tổng hợp phần cứng, phân tích Netlist và đánh giá định thời trên FPGA** ... [CẦN BỔ SUNG: số trang]
-  * 4.1. Cấu hình dự án tổng hợp trên Intel Quartus Prime (`arm_single_cycle.qsf`) ... [CẦN BỔ SUNG: số trang]
-  * 4.2. Phân tích sơ đồ Netlist RTL Viewer ................................. [CẦN BỔ SUNG: số trang]
-  * 4.3. Thống kê và phân tích tài nguyên phần cứng (Analysis & Synthesis và Fitter) ... [CẦN BỔ SUNG: số trang]
-  * 4.4. Phân tích thời gian tĩnh (Timing Analyzer) và tần số cực đại $F_{max}$ ... [CẦN BỔ SUNG: số trang]
-  * 4.5. Đánh giá kiến trúc đơn chu kỳ và đối chiếu tài liệu tham khảo ....... [CẦN BỔ SUNG: số trang]
-* **Chương 5. Quản lý mã nguồn, hướng dẫn tái lập và hướng phát triển** ....... [CẦN BỔ SUNG: số trang]
-  * 5.1. Tổ chức kho lưu trữ dự án và lịch sử phát triển trên GitHub ....... [CẦN BỔ SUNG: số trang]
-  * 5.2. Quy trình chạy mô phỏng ModelSim và tổng hợp trên Quartus Prime .... [CẦN BỔ SUNG: số trang]
-  * 5.3. Hướng dẫn lấy bổ sung hình ảnh chưa có trong kho lưu trữ ........... [CẦN BỔ SUNG: số trang]
-  * 5.4. Đề xuất hoàn thiện kiểm thử và phát triển phần cứng tiếp theo ...... [CẦN BỔ SUNG: số trang]
-* **KẾT LUẬN** .................................................................................. [CẦN BỔ SUNG: số trang]
-* **PHỤ LỤC** ................................................................................... [CẦN BỔ SUNG: số trang]
-  * Phụ lục A. Bảng mã máy chi tiết trong `sim/memfile.dat` ................. [CẦN BỔ SUNG: số trang]
-  * Phụ lục B. Toàn văn mã nguồn SystemVerilog và tệp cấu hình hệ thống ..... [CẦN BỔ SUNG: số trang]
-* **TÀI LIỆU THAM KHẢO** ........................................................................ [CẦN BỔ SUNG: số trang]
+* **MỞ ĐẦU**
+* **Chương 1. Tổng quan đề tài và cơ sở lý thuyết kiến trúc ARM**
+  * 1.1. Giới thiệu chung về vi xử lý RISC và kiến trúc ARMv4
+    * 1.1.1. Đặc trưng tập lệnh RISC và kiến trúc Load/Store
+    * 1.1.2. Tổ chức bộ nhớ kiến trúc Harvard và quy tắc căn chỉnh 4 byte
+    * 1.1.3. Cơ chế thực thi có điều kiện và vai trò thanh ghi R15
+  * 1.2. Kiến trúc vi xử lý đơn chu kỳ và định dạng tập lệnh hỗ trợ
+    * 1.2.1. Chu trình thực thi lệnh đơn chu kỳ ($CPI = 1$)
+    * 1.2.2. Định dạng mã lệnh 32-bit của các nhóm lệnh hỗ trợ
+  * 1.3. Ngôn ngữ thiết kế phần cứng, công cụ và phần cứng mục tiêu
+    * 1.3.1. Ngôn ngữ mô tả phần cứng SystemVerilog (IEEE 1800-2017)
+    * 1.3.2. Công cụ tổng hợp, mô phỏng và chip FPGA Intel MAX 10
+  * 1.4. Bài toán thiết kế và phạm vi hiện thực của dự án
+* **Chương 2. Thiết kế vi kiến trúc và các khối phần cứng RTL**
+  * 2.1. Kiến trúc phân cấp hệ thống (`top.sv` và `arm.sv`)
+    * 2.1.1. Giao tiếp cấp cao nhất giữa lõi vi xử lý và hai bộ nhớ
+    * 2.1.2. Phân tách Khối điều khiển và Đường truyền dữ liệu
+  * 2.2. Thiết kế Khối điều khiển (`controller.sv`)
+    * 2.2.1. Khối giải mã lệnh (`decode`, `maindec`, `aludec`, `pclogic`)
+    * 2.2.2. Thanh ghi cờ và khối kiểm tra 14 điều kiện (`condlogic`, `condcheck`)
+    * 2.2.3. Cơ chế khóa an toàn tín hiệu điều khiển (Signal Gating)
+  * 2.3. Thiết kế Đường truyền dữ liệu (`datapath.sv`)
+    * 2.3.1. Bộ đếm chương trình và logic cập nhật PC (`flopr`, `adder`, `mux2`)
+    * 2.3.2. Tệp thanh ghi đa dụng `regfile.sv` và xử lý thanh ghi R15
+    * 2.3.3. Khối mở rộng hằng số tức thời `extend.sv`
+    * 2.3.4. Khối mở rộng Barrel Shifter 32-bit `shifter.sv`
+    * 2.3.5. Đơn vị số học và logic `alu.sv` và logic tạo cờ NZCV
+  * 2.4. Thiết kế hệ thống bộ nhớ và các phần tử nhớ (`imem`, `dmem`, `flopenr`)
+  * 2.5. Phân tích luồng thực thi từng nhóm lệnh và mô hình đường trễ tới hạn
+* **Chương 3. Xây dựng kịch bản kiểm thử và mô phỏng trên ModelSim**
+  * 3.1. Chương trình kiểm thử hợp ngữ 21 lệnh (`memfile.dat`, `generate_memfile.py`)
+  * 3.2. Thiết kế Self-checking Testbench (`testbench.sv`) và kịch bản `run_sim.do`
+  * 3.3. Phân tích dạng sóng và kết quả mô phỏng từng giai đoạn
+    * 3.3.1. Giai đoạn đặt lại hệ thống và xử lý số học/logic (Chu kỳ 1–7)
+    * 3.3.2. Giai đoạn kiểm thử khối Barrel Shifter (Chu kỳ 8–9)
+    * 3.3.3. Giai đoạn cập nhật cờ trạng thái và rẽ nhánh `BEQ` (Chu kỳ 10–13)
+    * 3.3.4. Giai đoạn truy xuất `dmem` và xác thực PASS (Chu kỳ 14–16)
+  * 3.4. Đánh giá mức độ bao phủ kiểm thử thực tế của Testbench
+* **Chương 4. Tổng hợp phần cứng, phân tích Netlist và đánh giá định thời trên FPGA**
+  * 4.1. Cấu hình dự án tổng hợp trên Intel Quartus Prime (`arm_single_cycle.qsf`)
+  * 4.2. Phân tích sơ đồ Netlist RTL Viewer
+  * 4.3. Thống kê và phân tích tài nguyên phần cứng (Analysis & Synthesis và Fitter)
+  * 4.4. Phân tích thời gian tĩnh (Timing Analyzer) và tần số cực đại $F_{max}$
+  * 4.5. Đánh giá kiến trúc đơn chu kỳ và đối chiếu tài liệu tham khảo
+* **Chương 5. Quản lý mã nguồn, hướng dẫn tái lập và hướng phát triển**
+  * 5.1. Tổ chức kho lưu trữ dự án và lịch sử phát triển trên GitHub
+  * 5.2. Quy trình chạy mô phỏng ModelSim và tổng hợp trên Quartus Prime
+  * 5.3. Đề xuất hoàn thiện kiểm thử và phát triển phần cứng tiếp theo
+* **KẾT LUẬN**
+* **PHỤ LỤC**
+  * Phụ lục A. Bảng mã máy chi tiết trong `sim/memfile.dat`
+  * Phụ lục B. Toàn văn mã nguồn SystemVerilog và tệp cấu hình hệ thống
+* **TÀI LIỆU THAM KHẢO**
+
+---
+
+<div align="center">
+
+## DANH MỤC CÁC BẢNG BIỂU
+
+</div>
+
+- **Bảng 1.1.** Tập lệnh cốt lõi và lệnh mở rộng được thiết kế trong mã nguồn của dự án
+- **Bảng 1.2.** Phần mềm và thiết bị mục tiêu sử dụng trong dự án
+- **Bảng 2.1.** Danh mục các module SystemVerilog trong hệ thống và cấu trúc phân cấp
+- **Bảng 2.2.** Bảng chân trị giải mã chính trong module `maindec.sv`
+- **Bảng 2.3.** Bảng chân trị giải mã phép toán ALU và cập nhật cờ trong module `aludec.sv`
+- **Bảng 2.4.** Bảng mã 14 điều kiện thực thi chuẩn ARM và nhánh mặc định trong module `condcheck.sv`
+- **Bảng 2.5.** Chế độ mở rộng hằng số tức thời trong khối `extend.sv`
+- **Bảng 2.6.** Phân bố bốn chế độ dịch bit trong khối Barrel Shifter (`shifter.sv`)
+- **Bảng 2.7.** Thông số thiết kế và giao tiếp cổng của hai khối bộ nhớ `imem.sv` và `dmem.sv`
+- **Bảng 3.1.** Chương trình hợp ngữ kiểm thử 21 lệnh trong `src/imem.sv` và `sim/memfile.dat`
+- **Bảng 3.2.** Truy vết kết quả mô phỏng từng chu kỳ trên ModelSim (chu kỳ 1 đến chu kỳ 16)
+- **Bảng 3.3.** Tổng hợp mức độ bao phủ kiểm thử hiện tại so với chức năng RTL đã thiết kế
+- **Bảng 4.1.** Thống kê tổng hợp tài nguyên và thông báo biên dịch trên Intel MAX 10 (`10M50DAF484C7G`)
+- **Bảng 4.2.** Phân bổ tài nguyên chi tiết sau bước *Fitter* theo từng thực thể trong hệ thống (`arm_single_cycle.fit.rpt`)
+- **Bảng 4.3.** Kết quả phân tích thời gian tĩnh (*Timing Analyzer*) trên chip `10M50DAF484C7G`
+- **Bảng 4.4.** Đối chiếu ước lượng lý thuyết trong tài liệu kho lưu trữ và kết quả Timing Analyzer thực tế
+- **Bảng 5.1.** Cấu trúc thư mục và tệp tin chính của dự án
+
+---
+
+<div align="center">
+
+## DANH MỤC CÁC HÌNH VẼ
+
+</div>
+
+- **Hình 1.1.** Khuôn dạng mã lệnh 32-bit kiến trúc ARMv4 cho các nhóm lệnh được hỗ trợ [2], [3]
+- **Hình 2.1.** Sơ đồ kiến trúc tổng thể hệ thống vi xử lý ARM 32-bit theo mô hình Harvard
+- **Hình 2.2.** Sơ đồ chi tiết Khối điều khiển `controller:c` trên RTL Viewer
+- **Hình 2.3.** Sơ đồ RTL Viewer chi tiết cấu trúc phần cứng của khối Barrel Shifter (`shifter:sh`)
+- **Hình 2.4.** Sơ đồ RTL Viewer chi tiết khối Số học và Logic (`alu:alu_inst`)
+- **Hình 3.1.** Dạng sóng mô phỏng toàn cảnh quá trình thực thi 16 chu kỳ trên ModelSim ($0 \div 175\text{ ns}$)
+- **Hình 3.2.** Dạng sóng kiểm tra hoạt động dịch bit của khối Barrel Shifter tại lệnh `LSL` và `LSR`
+- **Hình 3.3.** Dạng sóng kiểm tra truy xuất bộ nhớ `DMEM` từ chu kỳ 14 đến chu kỳ 16
+- **Hình 3.4.** Kết quả xác thực tự động trên cửa sổ Transcript của ModelSim tại $175\text{ ns}$
+- **Hình 4.1.** Sơ đồ RTL Viewer cấp đỉnh `top` sau tổng hợp trên Intel Quartus Prime
+- **Hình 4.2.** Sơ đồ RTL Viewer chi tiết `datapath:dp` thể hiện vị trí tích hợp khối `shifter:sh`
+- **Hình 4.3.** Báo cáo *Flow Summary* sau bước *Analysis & Synthesis* trên Intel Quartus Prime
+- **Hình 4.4.** Báo cáo *Flow Summary* sau bước *Fitter* và kết quả *Fmax Summary* trên Intel Quartus Prime
 
 ---
 
@@ -262,7 +310,7 @@ Ngoài phần Mở đầu, Kết luận, Phụ lục và Tài liệu tham khảo
 - **Chương 2. Thiết kế vi kiến trúc và các khối phần cứng RTL:** Phân tích chi tiết kiến trúc phân cấp từ module `top.sv`, `arm.sv` xuống từng khối trong Control Unit (`decode`, `maindec`, `aludec`, `pclogic`, `condlogic`, `condcheck`), Datapath (`regfile`, `shifter`, `extend`, `alu`, các bộ cộng và bộ dồn kênh), hai khối bộ nhớ (`imem`, `dmem`), cũng như đường đi tín hiệu cho từng nhóm lệnh và mô hình đường trễ tới hạn.
 - **Chương 3. Xây dựng kịch bản kiểm thử và mô phỏng trên ModelSim:** Mô tả chương trình hợp ngữ kiểm thử 21 lệnh, cơ chế tự kiểm tra của `testbench.sv`, tập lệnh tự động `run_sim.do`, phân tích chi tiết dạng sóng qua từng chu kỳ (từ lúc reset đến khi PASS ở chu kỳ 16 tại mốc `175 ns`) và đánh giá trung thực phạm vi bao phủ kiểm thử.
 - **Chương 4. Tổng hợp phần cứng, phân tích Netlist và đánh giá định thời trên FPGA:** Phân tích sơ đồ RTL Viewer, thống kê tài nguyên sử dụng thực tế sau bước Analysis & Synthesis (`5.395 LEs`) và bước Fitter (`4.056 LEs`), lý giải nguyên nhân không suy diễn Block RAM M9K và tối ưu thanh ghi cờ, trình bày kết quả đo tần số cực đại $F_{max}$ từ Timing Analyzer ($44,38\text{ MHz}$ tại Slow 1200mV 85C) và đối chiếu khách quan với ước lượng lý thuyết ban đầu.
-- **Chương 5. Quản lý mã nguồn, hướng dẫn tái lập và hướng phát triển:** Trình bày cấu trúc kho lưu trữ trên GitHub, hướng dẫn chạy mô phỏng và tổng hợp lại dự án, danh mục hình ảnh minh họa đã tích hợp và đề xuất các hướng hoàn thiện thực nghiệm tiếp theo.
+- **Chương 5. Quản lý mã nguồn, hướng dẫn tái lập và hướng phát triển:** Trình bày cấu trúc kho lưu trữ trên GitHub, hướng dẫn chạy mô phỏng, tổng hợp lại dự án và đề xuất các hướng hoàn thiện thực nghiệm tiếp theo.
 ---
 
 # Chương 1. Tổng quan đề tài và cơ sở lý thuyết kiến trúc ARM
@@ -335,7 +383,7 @@ Toàn bộ dự án được phát triển bằng **SystemVerilog** theo chuẩn
 
 ### 1.3.2. Công cụ tổng hợp, mô phỏng và chip FPGA Intel MAX 10
 
-Thông số về chuỗi công cụ thiết kế, kiểm chứng và chip mục tiêu được tổng hợp chính xác từ tệp cấu hình `quartus/arm_single_cycle.qsf`, báo cáo biên dịch trên máy cục bộ và tài liệu kho lưu trữ, được liệt kê trong Bảng 1.2 [5].
+Thông số về chuỗi công cụ thiết kế, kiểm chứng và chip mục tiêu được tổng hợp chính xác từ tệp cấu hình `quartus/arm_single_cycle.qsf`, báo cáo biên dịch trực tiếp trên Intel Quartus Prime và tài liệu kho lưu trữ, được liệt kê trong Bảng 1.2 [5].
 
 Bảng 1.2. Phần mềm và thiết bị mục tiêu sử dụng trong dự án
 
@@ -356,7 +404,7 @@ Dựa trên nội dung thực tế trong mã nguồn và cấu hình dự án, p
    - Mở rộng đường dữ liệu bằng khối **Barrel Shifter 32-bit (`shifter.sv`)** gắn tại ngõ ra `rd2` của tệp thanh ghi để hỗ trợ 4 chế độ dịch bit tổ hợp (`LSL`, `LSR`, `ASR`, `ROR`) trên 0 đến 31 bit.
    - Mở rộng khối điều khiển với **bộ giải mã 14 mã điều kiện ARM (`condcheck.sv`)** (`EQ` đến `LE`, cộng nhánh luôn thực thi `AL`) và hỗ trợ giải mã lệnh so sánh **`CMP`** (`aludec.sv`, `decode.sv`).
 3. **Kiểm chứng mô phỏng tự động trên ModelSim:** Thực thi chương trình 21 lệnh trong `memfile.dat` thông qua `testbench.sv`, xác minh tính đúng đắn của các phép tính `ADD`, `SUB`, `AND`, `ORR`, tiền dịch `LSL` và `LSR`, cập nhật cờ với `SUBS`, rẽ nhánh `BEQ`/`B`, cùng cơ chế đọc/ghi bộ nhớ `LDR`/`STR`.
-4. **Tổng hợp và phân tích tài nguyên/định thời trên Quartus Prime:** Hoàn tất toàn bộ quy trình biên dịch (*Analysis & Synthesis*, *Fitter*, *Assembler*, *Timing Analyzer*, *EDA Netlist Writer*) cho chip `10M50DAF484C7G`. Đồng thời, báo cáo ghi nhận trung thực hai giới hạn hiện tại của phiên bản mã nguồn: (i) kịch bản `memfile.dat` chưa có ca kiểm thử trực tiếp cho `ASR`, `ROR`, `CMP` và 12 mã điều kiện khác ngoài `EQ`/`AL`; (ii) tệp cấu hình `arm_single_cycle.qsf` chưa khai báo tệp ràng buộc thời gian `.sdc` và chưa thực hiện gán chân vật lý (`set_location_assignment`) để nạp chạy thực nghiệm trên bo mạch DE10-Lite.
+4. **Tổng hợp và phân tích tài nguyên/định thời trên Quartus Prime:** Hoàn tất toàn bộ quy trình biên dịch (*Analysis & Synthesis*, *Fitter*, *Assembler*, *Timing Analyzer*, *EDA Netlist Writer*) cho chip `10M50DAF484C7G`. Đồng thời, báo cáo ghi nhận trung thực hai giới hạn hiện tại của phiên bản mã nguồn: (i) kịch bản `memfile.dat` chưa có ca kiểm thử trực tiếp cho `ASR`, `ROR`, `CMP` và 13 mã điều kiện khác ngoài `EQ`/`AL`; (ii) tệp cấu hình `arm_single_cycle.qsf` chưa khai báo tệp ràng buộc thời gian `.sdc` và chưa thực hiện gán chân vật lý (`set_location_assignment`) để nạp chạy thực nghiệm trên bo mạch DE10-Lite.
 
 ---
 
@@ -635,7 +683,7 @@ Bảng 3.1. Chương trình hợp ngữ kiểm thử 21 lệnh trong `src/imem.s
 ## 3.2. Thiết kế Self-checking Testbench (`testbench.sv`) và kịch bản `run_sim.do`
 
 Module kiểm thử `sim/testbench.sv` áp dụng phương pháp **Self-checking Testbench** với thang đo thời gian `` `timescale 1ns / 1ps ``, bao bọc thực thể `top dut` và thực hiện giám sát tự động theo từng chu kỳ:
-- **Tạo xung nhịp (`clk`) và đặt lại (`reset`):** Khối `always` tạo xung nhịp chu kỳ $10\text{ ns}$ (mức cao $5\text{ ns}$, mức thấp $5\text{ ns}$, tương đương $100\text{ MHz}$ trong mô phỏng chức năng lý tưởng không xét trễ vật lý). Khối `initial` giữ `reset = 1'b1` trong khoảng thời gian `#22` ($0 \div 22\text{ ns}$, phủ qua hai sườn dương đầu tiên tại $0\text{ ns}$ và $20\text{ ns}$), sau đó hạ `reset = 1'b0`.
+- **Tạo xung nhịp (`clk`) và đặt lại (`reset`):** Khối `always` tạo xung nhịp chu kỳ $10\text{ ns}$ (mức cao $5\text{ ns}$, mức thấp $5\text{ ns}$, tương đương $100\text{ MHz}$ trong mô phỏng chức năng lý tưởng không xét trễ vật lý). Khối `initial` giữ `reset = 1'b1` trong khoảng thời gian `#22` ($0 \div 22\text{ ns}$, phủ qua các sườn dương tại $0\text{ ns}$, $10\text{ ns}$ và $20\text{ ns}$), sau đó hạ `reset = 1'b0`.
 - **Chiến lược lấy mẫu an toàn tại cạnh xuống (`always @(negedge clk)`):** Ngay sau khi `reset` xuống mức 0, bộ đếm `cycle_count` tăng thêm 1 tại mỗi sườn xuống của `clk`. Việc lấy mẫu kiểm tra tại cạnh xuống đảm bảo toàn bộ tín hiệu tổ hợp và dữ liệu thanh ghi vừa được cập nhật tại sườn dương trước đó đã hoàn toàn ổn định.
 - **Cơ chế tự động phán đoán PASS / FAIL / TIMEOUT:**
   - Khi `memwrite` tích cực mức 1, testbench in nhật ký `[Cycle <N>] Ghi vao Bo Nho DMEM: Dia chi = ..., Du lieu = ...`.
@@ -730,8 +778,8 @@ Bảng 3.3. Tổng hợp mức độ bao phủ kiểm thử hiện tại so vớ
 | :--- | :--- | :--- |
 | Phép toán ALU (`alu.sv`, `aludec.sv`) | `ADD`, `SUB`, `SUBS`, `AND`, `ORR` | `ADDS`, `ANDS`, `ORRS`, `CMP` (`nowrite=1`) |
 | Barrel Shifter (`shifter.sv`) | `LSL #2`, `LSR #1` | `ASR` (`2'b10`), `ROR` (`2'b11`), trường hợp biên `shamt = 0` / `shamt = 31` |
-| Mã điều kiện (`condcheck.sv`) | `AL` (`1110`), `EQ` (`0000` ở cả hai nhánh đúng và sai) | 12 mã còn lại: `NE`, `CS/HS`, `CC/LO`, `MI`, `PL`, `VS`, `VC`, `HI`, `LS`, `GE`, `LT`, `GT`, `LE` |
-| Truy xuất bộ nhớ (`imem.sv`, `dmem.sv`) | `STR`, `LDR` (tại offset `#84`, `#88`) | Địa chỉ không liên kết từ hoặc ngoài phạm vi 64 từ |
+| Mã điều kiện (`condcheck.sv`) | `AL` (`1110`), `EQ` (`0000` ở cả hai nhánh đúng và sai) | 13 mã còn lại: `NE`, `CS/HS`, `CC/LO`, `MI`, `PL`, `VS`, `VC`, `HI`, `LS`, `GE`, `LT`, `GT`, `LE` |
+| Truy xuất bộ nhớ (`imem.sv`, `dmem.sv`) | `STR`, `LDR` (tại offset `#84`, `#88`) | Địa chỉ không căn chỉnh theo từ (lệch biên 4 byte) hoặc ngoài phạm vi 64 từ |
 | Cập nhật PC (`pclogic.sv`) | Tăng tuần tự `PC+4` và rẽ nhánh `B` / `BEQ` (`PC+8`) | Lệnh xử lý dữ liệu hoặc `LDR` ghi trực tiếp vào thanh ghi đích `R15` (`Rd = 4'b1111`) |
 
 Như vậy, đối với tất cả các ca có trong kịch bản kiểm thử 21 lệnh, hệ thống đã hoạt động chính xác tuyệt đối 100% và đạt điều kiện tự kiểm thử ở chu kỳ thứ 16 (`175 ns`). Phần chưa kiểm thử (`ASR`, `ROR`, `CMP` và các điều kiện mở rộng khác) là dư địa rõ ràng để bổ sung test vector trong giai đoạn phát triển tiếp theo.
@@ -790,7 +838,7 @@ Bảng 4.1. Thống kê tổng hợp tài nguyên và thông báo biên dịch t
 | Phân loại LUT theo số ngõ vào (4 / 3 / $\le$2 inputs) | `2.518` / `282` / `99` | `2.518` / `282` / `100` | Chế độ arithmetic: `90` LEs; normal: `2.810` LEs |
 | Tổng số chân giao tiếp (*Total Pins*) | `67` | `67` | `360` chân (`19%`, 2 input + 65 output chuẩn `2.5 V`) |
 | Khối nhớ nhúng M9K / *Total Memory Bits* | `0` / `0` | `0` / `0` | `182` M9Ks / `1.677.312` bit (`0%`) |
-| Nhân nhân cứng / PLLs / UFM / ADC | `0` / `0` / `0` / `0` | `0` / `0` / `0` / `0` | Không sử dụng khối DSP hay PLL |
+| Bộ nhân cứng (Embedded Multiplier) / PLLs / UFM / ADC | `0` / `0` / `0` / `0` | `0` / `0` / `0` / `0` | Không sử dụng khối DSP hay PLL |
 | Chốt ngoài ý muốn (*Inferred Latches*) | `0` | `0` | Netlist sạch hoàn toàn |
 | Số lỗi (*Errors*) / Cảnh báo (*Warnings*) | `0` lỗi / `5` cảnh báo | `0` lỗi / `5` cảnh báo (2 critical warnings) | Đạt biên dịch toàn phần |
 
@@ -815,6 +863,8 @@ Bảng 4.2. Phân bổ tài nguyên chi tiết sau bước *Fitter* theo từng 
 | — **`\|dmem:dmem_inst`** | `2.473` (`2.473`) | `2.048` (`2.048`) | `425` | `1.016` | `1.032` | 64 từ $\times$ 32 bit = 2.048 Flip-Flop rời |
 | — **`\|imem:imem_inst`** | `65` (`65`) | `0` (`0`) | `62` | `0` | `3` | Tổng hợp thành LUT ROM từ 21 lệnh |
 
+*Ghi chú về tổng phân cấp trên Quartus Fitter:* Tổng số *Logic Cells* khi cộng đơn lẻ các thực thể con (`1 + 1.556 + 2.473 + 65 = 4.095` > `4.056` tại `|top`, hay `36 + 1.525 = 1.561` > `1.556` tại `|arm:arm_core`) lớn hơn tổng hiển thị ở nút cha. Đây là cơ chế tối ưu hoàn toàn bình thường của trình đặt và đi dây (*Quartus Fitter*), cho phép ghép thanh ghi và chia sẻ chung phần tử logic (*register packing* / *LE sharing*) xuyên qua ranh giới phân cấp giữa các module.
+
 Từ các báo cáo `arm_single_cycle.map.rpt` và `arm_single_cycle.fit.rpt`, có ba kết luận kỹ thuật sâu sắc cần được lý giải rõ ràng:
 1. **Nguyên nhân `Total Memory Bits = 0` và `dmem` chiếm tới 2.473 Logic Cells / 2.048 Registers:** Thông báo tổng hợp `Info (276007)` chỉ ra `dmem:dmem_inst|RAM` không được Quartus ánh xạ thành Block RAM cứng M9K do sử dụng logic đọc bất đồng bộ (`assign rd = RAM[a[7:2]]`) đặc trưng của kiến trúc Single-Cycle, trong khi Block RAM M9K trên MAX 10 đòi hỏi cổng đọc đồng bộ theo xung nhịp. Tương tự, `Info (276013)` giải thích `imem` không ánh xạ sang MIF RAM. Hệ quả là Quartus tổng hợp 64 từ $\times$ 32-bit của `dmem` thành $64 \times 32 = 2.048$ Flip-Flop rời (cộng thêm $480$ Flip-Flop của 15 thanh ghi `regfile`, $32$ Flip-Flop của `pcreg` và $1$ Flip-Flop cờ tạo nên đúng $2.048 + 480 + 32 + 1 = 2.561$ thanh ghi toàn chip!).
 2. **Tối ưu logic do ROM `imem` cố định:** Thông báo `Info (17049)` ghi nhận 3 thanh ghi bị loại bỏ do mất tải đầu ra (*Lost fanout*) là `flagreg0|q[1]`, `flagreg0|q[0]` và `flagreg1|q[1]` (các cờ $C, V, N$), chỉ giữ lại đúng 1 thanh ghi cho cờ $Z$ (`flagreg1|q[0]`). Lý do là nội dung ROM `imem` đang gắn cố định 21 lệnh chỉ dùng hai điều kiện `AL` và `EQ` (chỉ phụ thuộc vào cờ $Z$), nên bộ tối ưu tổng hợp toàn hệ thống tự động tỉa bỏ các thanh ghi cờ $N, C, V$ và logic `extend` thừa chưa từng được đọc bởi chương trình cố định đó. Nếu nạp ROM ngoài hoặc nối bộ nạp lệnh động, toàn bộ 4 bit thanh ghi cờ sẽ được giữ lại đầy đủ.
@@ -836,14 +886,14 @@ Từ Bảng 4.3 rút ra hai nhận xét quan trọng:
 - **Tần số hoạt động tối đa tin cậy:** Tại mô hình trường hợp xấu nhất (*Worst-case* `Slow 1200mV 85C`), tần số cực đại của thiết kế đạt **$44,38\text{ MHz}$** (tương ứng chu kỳ tối thiểu $T_{min} = 1{,}000 - (-21{,}534) = 22{,}534\text{ ns}$). Các giá trị *Setup Slack* âm (`-21,534 ns`) xuất hiện hoàn toàn do mốc so sánh mặc định `1.000 ns` (1 GHz) khi thiếu tệp `.sdc`; nếu khai báo ràng buộc chuẩn như xung `25 MHz` ($40\text{ ns}$) hoặc `40 MHz` ($25\text{ ns}$), các đường thanh ghi-tới-thanh ghi đều đạt giá trị *Setup Slack* dương. (Lưu ý rằng `Timing Analyzer` chỉ tính $F_{max}$ giữa các thanh ghi nội bộ có cùng miền xung nhịp `clk`, các cổng vào/ra `reset`, `dataadr`, `writedata`, `memwrite` hiện nằm trong nhóm chưa khai báo trễ *Unconstrained Input/Output Ports*).
 - **Độ an toàn *Hold Time*:** Trên cả ba góc phân tích, *Worst-case Hold Slack* đều dương (nhỏ nhất là `+0,459 ns` tại `Fast 1200mV 0C` với tổng vi phạm `End Point TNS = 0,000`), khẳng định thiết kế không mắc lỗi vi phạm thời gian giữ.
 
-Để bảo đảm tính minh bạch khoa học tuyệt đối, Bảng 4.4 đối chiếu rõ ràng giữa con số ước lượng lý thuyết từng được nêu trong tài liệu dự án (`README.md` và bản nháp cuối kỳ) với số liệu đo thực tế từ `arm_single_cycle.sta.rpt`.
+Để bảo đảm tính minh bạch khoa học tuyệt đối, Bảng 4.4 đối chiếu rõ ràng giữa con số ước lượng lý thuyết từng được nêu trong tài liệu dự án (`README.md` và mô hình ước lượng lý thuyết) với số liệu đo thực tế từ `arm_single_cycle.sta.rpt`.
 
 Bảng 4.4. Đối chiếu ước lượng lý thuyết trong tài liệu kho lưu trữ và kết quả Timing Analyzer thực tế
 
 | Nguồn số liệu | Phương pháp xác định | Chu kỳ tới hạn | $F_{max}$ | Điều kiện áp dụng & Lưu ý |
 | :--- | :--- | :---: | :---: | :--- |
-| Tài liệu trong repo (`README.md` / báo cáo nháp) | Cộng ước lượng trễ lý thuyết từng khối ($t_{pc\_q} + t_{imem} + t_{reg} + t_{shifter} + t_{alu} + t_{dmem} + t_{mux} + t_{setup}$) | $\approx 31{,}8\text{ ns}$ | $\approx 31{,}45\text{ MHz}$ | Không trích xuất từ báo cáo STA của Quartus; mang tính minh họa giả định công nghệ và ghép thừa $t_{shifter}$ vào đường `LDR` |
-| Báo cáo STA cục bộ (`arm_single_cycle.sta.rpt`) | Công cụ **Timing Analyzer** sau *Place & Route* trên chip `10M50DAF484C7G` | $22{,}534\text{ ns}$ (Slow 85C) | **$44,38\text{ MHz}$** | Áp dụng cho đường thanh ghi-tới-thanh ghi khi `imem` cố định 21 lệnh và chưa có ràng buộc I/O hoặc tệp `.sdc` |
+| Tài liệu dự án trước đây (`README.md` / ước lượng lý thuyết) | Cộng ước lượng trễ lý thuyết từng khối ($t_{pc\_q} + t_{imem} + t_{reg} + t_{shifter} + t_{alu} + t_{dmem} + t_{mux} + t_{setup}$) | $\approx 31{,}8\text{ ns}$ | $\approx 31{,}45\text{ MHz}$ | Không trích xuất từ báo cáo STA của Quartus; mang tính minh họa giả định công nghệ và ghép thừa $t_{shifter}$ vào đường `LDR` |
+| Kết quả STA trực tiếp trên Quartus (`arm_single_cycle.sta.rpt`) | Công cụ **Timing Analyzer** sau *Place & Route* trên chip `10M50DAF484C7G` | $22{,}534\text{ ns}$ (Slow 85C) | **$44,38\text{ MHz}$** | Áp dụng cho đường thanh ghi-tới-thanh ghi khi `imem` cố định 21 lệnh và chưa có ràng buộc I/O hoặc tệp `.sdc` |
 
 ## 4.5. Đánh giá kiến trúc đơn chu kỳ và đối chiếu tài liệu tham khảo
 
@@ -860,7 +910,7 @@ Theo phân tích so sánh trong giáo trình chuẩn *Digital Design and Compute
 Toàn bộ dự án được quản lý phiên bản bằng Git và lưu trữ tại địa chỉ:  
 `https://github.com/DkaRobotEngineer/arm-32bit-single-cycle-processor-`.
 
-Cấu trúc tổ chức các thư mục và tệp tin chính của kho lưu trữ (bao gồm các báo cáo Quartus bổ sung từ máy cục bộ vào `docs/quartus_reports/`) được tóm tắt trong Bảng 5.1.
+Cấu trúc tổ chức các thư mục và tệp tin chính của kho lưu trữ (bao gồm các báo cáo biên dịch trực tiếp từ Intel Quartus Prime lưu trong `docs/quartus_reports/`) được tóm tắt trong Bảng 5.1.
 
 Bảng 5.1. Cấu trúc thư mục và tệp tin chính của dự án
 
@@ -870,10 +920,10 @@ Bảng 5.1. Cấu trúc thư mục và tệp tin chính của dự án
 | `sim/` | `testbench.sv`, `run_sim.do`, `memfile.dat`, `generate_memfile.py` | Môi trường kiểm thử ModelSim và sinh mã máy |
 | `quartus/` | `arm_single_cycle.qpf`, `arm_single_cycle.qsf`, `memfile.dat` | Cấu hình dự án Quartus Prime (các file build tạm trong `db/`, `output_files/` được bỏ qua qua `.gitignore`) |
 | `docs/images/` | 13 tệp ảnh PNG (`arm_instruction_formats.png`, `arch_harvard_top.png`, `rtl_controller.png`, `rtl_shifter.png`, `rtl_alu.png`, `rtl_viewer_top.png`, `rtl_datapath_shifter.png`, `quartus_flow_summary.png`, `quartus_fitter_fmax.png`, `modelsim_*.png`) | Đủ 13/13 hình ảnh khuôn dạng mã lệnh, kiến trúc, Netlist RTL, báo cáo tổng hợp và dạng sóng |
-| `docs/quartus_reports/` | 7 tệp báo cáo văn bản (`.flow.rpt`, `.map.rpt`/`.summary`, `.fit.rpt`/`.summary`, `.sta.rpt`/`.summary`) | Kết quả biên dịch đầy đủ từ Intel Quartus Prime trên máy cục bộ |
-| Thư mục gốc | `README.md`, `REPORT_TEMPLATE.md`, `BAO_CAO_CHUAN_UET.md`, `24022854_NguyenTienDat_BaoCao_ChuanUET.docx`, `24022854_NguyenTienDat_BaoCaoCuoiKi_SingleCycleProcesser.pdf`, `memfile.dat`, `.gitignore` | Tài liệu dự án, báo cáo kỹ thuật và tệp mã máy gốc |
+| `docs/quartus_reports/` | 7 tệp báo cáo văn bản (`.flow.rpt`, `.map.rpt`/`.summary`, `.fit.rpt`/`.summary`, `.sta.rpt`/`.summary`) | Kết quả biên dịch trực tiếp từ Intel Quartus Prime |
+| Thư mục gốc | `README.md`, `memfile.dat`, `.gitignore` | Tài liệu mô tả dự án, tệp mã máy kiểm thử và cấu hình Git |
 
-Về quá trình phát triển được ghi nhận trong lịch sử commit trên GitHub (từ ngày 21/11/2026 đến ngày 23/11/2026 theo dấu thời gian hệ thống trong repo): commit đầu tiên (`47c1d9f`) khởi tạo toàn bộ 20 module SystemVerilog, dự án Quartus và môi trường mô phỏng; các commit tiếp theo hoàn thiện đường dẫn tự động trong `sim/run_sim.do` (`4ae7a68`, `5fe367f`), cập nhật báo cáo PDF cuối kỳ (`f1a47be`), dọn dẹp các bản nháp `.doc` trung gian (`87abff2`) và nhúng 8 hình ảnh kết quả vào `README.md` (`7c62e35`). Đồng thời cần lưu ý trong tệp `sim/generate_memfile.py` hiện vẫn còn lưu đường dẫn ghi tệp cũ (`C:\Users\nguye\.gemini\antigravity\scratch\arm_single_cycle\...`), do đó nếu chạy lại script sinh mã lệnh trên máy khác hoặc tại `D:\arm_single_cycle\`, cần cập nhật lại hai dòng `output_path` cho khớp với thư mục hiện hành.
+Về quá trình phát triển được ghi nhận trong lịch sử commit trên GitHub (từ ngày 21/11/2026 đến ngày 23/11/2026 theo dấu thời gian hệ thống trong repo): commit đầu tiên (`47c1d9f`) khởi tạo toàn bộ 20 module SystemVerilog, dự án Quartus và môi trường mô phỏng; các commit tiếp theo hoàn thiện đường dẫn tự động trong `sim/run_sim.do` (`4ae7a68`, `5fe367f`), cập nhật tài liệu kỹ thuật, dọn dẹp các tệp trung gian (`87abff2`) và bổ sung hình ảnh minh họa kết quả vào `README.md` (`7c62e35`). Đồng thời, kịch bản `sim/generate_memfile.py` sử dụng đường dẫn tương đối qua thư viện chuẩn `os.path` để có thể chạy tái lập trực tiếp từ bất kỳ thư mục làm việc nào.
 
 ## 5.2. Quy trình chạy mô phỏng ModelSim và tổng hợp trên Quartus Prime
 
@@ -890,34 +940,10 @@ Về quá trình phát triển được ghi nhận trong lịch sử commit trê
 - Bước 2: Nhấn **Start Compilation** (`Ctrl + L`) để chạy tuần tự các bước *Analysis & Synthesis*, *Fitter*, *Assembler* và *Timing Analyzer*.
 - Bước 3: Sau khi biên dịch xong, xem sơ đồ Netlist tại **Tools $\rightarrow$ Netlist Viewers $\rightarrow$ RTL Viewer**; mở báo cáo tổng hợp bằng phím tắt `Ctrl + R` (hoặc **Processing $\rightarrow$ Compilation Report**), xem bảng tài nguyên tại mục **Flow Summary** và thông số tần số cực đại tại mục **Timing Analyzer $\rightarrow$ Slow 1200mV 85C Model $\rightarrow$ Fmax Summary**.
 
-## 5.3. Tổng hợp danh mục hình ảnh minh họa đã tích hợp trong báo cáo
-
-Toàn bộ **13/13 hình minh họa** từ Hình 1.1 đến Hình 4.4 đều đã có tệp ảnh PNG thực tế trong thư mục `docs/images/` và được nhúng đầy đủ vào bản báo cáo Word (`24022854_NguyenTienDat_BaoCao_ChuanUET.docx`), được thống kê tại Bảng 5.2.
-
-Bảng 5.2. Danh mục đầy đủ 13 hình ảnh minh họa trong kho lưu trữ `docs/images/`
-
-| Ký hiệu hình | Tệp ảnh tương ứng (`docs/images/`) | Nội dung và nguồn trích xuất |
-| :---: | :--- | :--- |
-| **Hình 1.1** | `arm_instruction_formats.png` | Sơ đồ khuôn dạng mã lệnh 32-bit ARMv4 khớp với mã nguồn RTL |
-| **Hình 2.1** | `arch_harvard_top.png` | Sơ đồ kiến trúc tổng thể Harvard kết nối `top`, `imem`, `dmem`, `arm` |
-| **Hình 2.2** | `rtl_controller.png` | Ảnh chụp RTL Viewer khối `controller:c` (bung `decode:dec` và `condlogic:cl`) |
-| **Hình 2.3** | `rtl_shifter.png` | Ảnh chụp RTL Viewer chi tiết khối Barrel Shifter `shifter:sh` |
-| **Hình 2.4** | `rtl_alu.png` | Ảnh chụp RTL Viewer chi tiết khối `alu:alu_inst` và mạch tạo cờ NZCV |
-| **Hình 3.1** | `modelsim_wave_full.png` | Dạng sóng mô phỏng toàn cảnh 16 chu kỳ trên ModelSim (`0`–`175 ns`) |
-| **Hình 3.2** | `modelsim_wave_shifter.png` | Dạng sóng phóng to kiểm tra Barrel Shifter (`LSL #2`, `LSR #1`) |
-| **Hình 3.3** | `modelsim_wave_memory.png` | Dạng sóng phóng to kiểm tra truy xuất `dmem` (`STR`/`LDR`) |
-| **Hình 3.4** | `modelsim_transcript_pass.png` | Cửa sổ Transcript ModelSim xác thực `ALL TESTS PASSED!` ở `175 ns` |
-| **Hình 4.1** | `rtl_viewer_top.png` | Ảnh chụp RTL Viewer cấp đỉnh `top` sau tổng hợp trên Quartus Prime |
-| **Hình 4.2** | `rtl_datapath_shifter.png` | Ảnh chụp RTL Viewer chi tiết `datapath:dp` thể hiện vị trí `shifter:sh` |
-| **Hình 4.3** | `quartus_flow_summary.png` | Báo cáo *Flow Summary* sau bước *Analysis & Synthesis* (`5.395 LEs`) |
-| **Hình 4.4** | `quartus_fitter_fmax.png` | Báo cáo *Flow Summary* sau *Fitter* (`4.056 LEs`) và *Fmax Summary* (`44,38 MHz`) |
-
-*(Khuyến nghị thêm: Nếu muốn chèn ảnh minh họa trang bìa theo Phụ lục 01, có thể tải logo chính thức của Trường Đại học Công nghệ - ĐHQGHN từ cổng thông tin của Nhà trường và chèn vào vị trí Logo trên Trang bìa và Trang phụ bìa).*
-
-## 5.4. Đề xuất hoàn thiện kiểm thử và phát triển phần cứng tiếp theo
+## 5.3. Đề xuất hoàn thiện kiểm thử và phát triển phần cứng tiếp theo
 
 Từ hiện trạng thiết kế và những giới hạn đã chỉ ra trong Chương 3 và Chương 4, bốn hướng nâng cấp cụ thể và thiết thực tiếp theo bao gồm:
-1. **Mở rộng bộ kiểm thử ModelSim phủ kín toàn bộ RTL:** Bổ sung thêm các chuỗi lệnh kiểm thử vào `sim/generate_memfile.py` và `sim/testbench.sv` để kiểm chứng trực tiếp chế độ dịch `ASR` trên số âm (`bit 31 = 1`), chế độ xoay vòng `ROR` (kể cả biên `shamt = 0` và `shamt = 31`), lệnh `CMP` (xác minh `nowrite = 1` không làm biến đổi `Rd`), lệnh ghi thẳng vào `R15` qua `pclogic`, và trọn bộ 12 mã điều kiện còn lại (`NE`, `CS`, `CC`, `MI`, `PL`, `VS`, `VC`, `HI`, `LS`, `GE`, `LT`, `GT`, `LE`).
+1. **Mở rộng bộ kiểm thử ModelSim phủ kín toàn bộ RTL:** Bổ sung thêm các chuỗi lệnh kiểm thử vào `sim/generate_memfile.py` và `sim/testbench.sv` để kiểm chứng trực tiếp chế độ dịch `ASR` trên số âm (`bit 31 = 1`), chế độ xoay vòng `ROR` (kể cả biên `shamt = 0` và `shamt = 31`), lệnh `CMP` (xác minh `nowrite = 1` không làm biến đổi `Rd`), lệnh ghi thẳng vào `R15` qua `pclogic`, và trọn bộ 13 mã điều kiện còn lại (`NE`, `CS/HS`, `CC/LO`, `MI`, `PL`, `VS`, `VC`, `HI`, `LS`, `GE`, `LT`, `GT`, `LE`).
 2. **Bổ sung tệp ràng buộc định thời `.sdc` và cấu hình chân trên DE10-Lite:** Tạo tệp `arm_single_cycle.sdc` khai báo chính xác xung nhịp hệ thống thực tế (ví dụ `25 MHz` chia từ bộ dao động `50 MHz` của DE10-Lite), bổ sung gán chân `set_location_assignment` cho `clk`, `reset` (nút nhấn) và xuất các bit trạng thái/địa chỉ kiểm tra ra 10 LED đỏ hoặc LED 7 đoạn để thực nghiệm trực tiếp trên bo mạch DE10-Lite.
 3. **Tối ưu hóa bộ nhớ bằng khối nhớ nhúng M9K Block RAM:** Cải tiến cấu trúc giao tiếp bộ nhớ để `imem` và `dmem` suy diễn được vào các khối M9K chuyên dụng trên chip MAX 10 (thông qua đọc đồng bộ theo xung nhịp ở mô hình đa chu kỳ hoặc sử dụng cổng bộ nhớ IP ROM/RAM phù hợp), giúp giảm mạnh tiêu hao từ `2.473 Logic Cells` / `2.048 Flip-Flop` xuống mức tiêu thụ phần tử logic cực thấp.
 4. **Nâng cấp vi kiến trúc lên Đường ống 5 tầng (5-Stage Pipeline) và ngoại vi robot:** Phân tách 5 pha (`IF`, `ID`, `EX`, `MEM`, `WB`) kèm các thanh ghi liên tầng và khối xử lý xung đột (*Hazard Unit* với *Forwarding* và *Stall*) để vượt ngưỡng $F_{max} = 44,38\text{ MHz}$ hiện tại; đồng thời bổ sung lệnh nhân cứng (`MUL`), giải mã xoay hằng số tức thời (`rot`), hỗ trợ offset âm trong `LDR`/`STR` và tích hợp bộ điều khiển ngoại vi PWM/UART/Encoder định hướng ứng dụng trong các hệ thống điều khiển nhúng ngành Kỹ thuật Robot.
@@ -934,7 +960,7 @@ Từ hiện trạng thiết kế và những giới hạn đã chỉ ra trong Ch
 1. **Về kiến trúc và mã nguồn phần cứng:** Xây dựng hoàn chỉnh hệ thống gồm 20 module phân cấp trong thư mục `src/`, vận hành theo mô hình Harvard với bộ nhớ lệnh `imem` ($64 \times 32\text{-bit}$) và bộ nhớ dữ liệu `dmem` ($64 \times 32\text{-bit}$) ánh xạ căn chỉnh 4 byte qua `a[7:2]`. Vi xử lý hỗ trợ 7 lệnh cơ bản (`ADD`, `SUB`, `AND`, `ORR`, `LDR`, `STR`, `B`) kèm giải mã lệnh so sánh `CMP`, tích hợp thành công khối mở rộng phần cứng **Barrel Shifter 32-bit** (4 chế độ `LSL`, `LSR`, `ASR`, `ROR` với bảo vệ `shamt == 0`) và khối kiểm tra **14 mã điều kiện thực thi chuẩn ARM** cùng cơ chế khóa an toàn bốn tín hiệu điều khiển qua cổng AND.
 2. **Về mô phỏng chức năng trên ModelSim:** Xây dựng kịch bản kiểm thử hợp ngữ 21 lệnh (`memfile.dat`) và `testbench.sv` tự động giám sát theo sườn xuống xung nhịp. Kết quả mô phỏng xác thực vi xử lý thực thi chính xác các phép toán số học/logic, tiền dịch `LSL`/`LSR`, cập nhật cờ `SUBS`, điều phối rẽ nhánh `BEQ` (chặn nhảy khi $Z=0$ và thực hiện nhảy khi $Z=1$), đọc/ghi bộ nhớ `STR`/`LDR`, hoàn thành và tự động báo **ALL TESTS PASSED** tại **chu kỳ thứ 16 (mốc `175 ns`)**.
 3. **Về tổng hợp và định thời trên Intel Quartus Prime:** Thiết kế biên dịch thành công trên Intel Quartus Prime 20.1.0 với **0 lỗi** và **0 chốt ngoài ý muốn (0 Latches)**, tiêu thụ **4.056 / 49.760 phần tử logic (`8%`)**, `2.561` thanh ghi và `67` chân I/O sau bước *Fitter*, đạt tần số cực đại đo bởi *Timing Analyzer* là **$44,38\text{ MHz}$** ở điều kiện `Slow 1200mV 85C` và đạt chuẩn *Hold Time* trên tất cả các điều kiện PVT.
-4. **Đánh giá trung thực các giới hạn:** Thiết kế hiện tại vẫn còn một số chức năng chưa được kiểm thử trực tiếp trên testbench (`ASR`, `ROR`, `CMP`, ghi `R15` và 12 mã điều kiện mở rộng), bộ nhớ `dmem` chưa tối ưu sang M9K Block RAM do đọc bất đồng bộ trong đơn chu kỳ, và dự án chưa thiết lập tệp `.sdc` cũng như chưa gán chân để nạp thử nghiệm trên bo mạch thực tế DE10-Lite. Những hạn chế này đã được phân tích rõ ràng để làm cơ sở trực tiếp cho các bước mở rộng tiếp theo.
+4. **Đánh giá trung thực các giới hạn:** Thiết kế hiện tại vẫn còn một số chức năng chưa được kiểm thử trực tiếp trên testbench (`ASR`, `ROR`, `CMP`, ghi `R15` và 13 mã điều kiện mở rộng), bộ nhớ `dmem` chưa tối ưu sang M9K Block RAM do đọc bất đồng bộ trong đơn chu kỳ, và dự án chưa thiết lập tệp `.sdc` cũng như chưa gán chân để nạp thử nghiệm trên bo mạch thực tế DE10-Lite. Những hạn chế này đã được phân tích rõ ràng để làm cơ sở trực tiếp cho các bước mở rộng tiếp theo.
 ---
 
 <div align="center">
@@ -2067,6 +2093,8 @@ run -all
 #### Phụ lục B.23. Tệp Python hỗ trợ chuyển đổi mã hợp ngữ sang mã máy (`sim/generate_memfile.py`)
 
 ```python
+import os
+
 # Assembler script to generate memfile.dat for ARM Single-Cycle Processor
 # Instructions:
 # 0x00: SUB R0, R0, R0             -> R0 = 0
@@ -2114,7 +2142,8 @@ def encode_branch(cond, cur_pc, target_pc):
     # offset = (target_pc - (cur_pc + 8)) >> 2
     offset = (target_pc - (cur_pc + 8)) >> 2
     offset24 = offset & 0x00FFFFFF
-    val = (cond << 28) | (2 << 26) | (5 << 24) | offset24 # 5 << 24 is 1010 in bits 27..24 -> Op=10, 1L=10
+    # bits[27:24] = 4'b1010 (Op=10, bit25=1, L=0) -> 0xA << 24
+    val = (cond << 28) | (0xA << 24) | offset24
     return val
 
 COND_AL = 0xE # 1110
@@ -2170,22 +2199,22 @@ instructions.append((0x4C, encode_mem(COND_AL, 0, 0, 1, 84), "STR R1, [R0, #84]"
 # 0x50: B 0x50
 instructions.append((0x50, encode_branch(COND_AL, 0x50, 0x50), "B 0x50 (loop)"))
 
-lines = []
-for pc, code, asm in instructions:
-    hex_str = f"{code:08x}"
-    lines.append(f"{hex_str} // 0x{pc:02x}: {asm}")
+lines = [f"{code:08x}" for _, code, _ in instructions]
 
-output_path = r"C:\Users\nguye\.gemini\antigravity\scratch\arm_single_cycle\sim\memfile.dat"
-with open(output_path, "w") as f:
-    for line in lines:
-        f.write(line + "\n")
+sim_dir = os.path.dirname(os.path.abspath(__file__))
+root_dir = os.path.dirname(sim_dir)
+output_paths = [
+    os.path.join(sim_dir, "memfile.dat"),
+    os.path.join(root_dir, "memfile.dat"),
+    os.path.join(root_dir, "quartus", "memfile.dat"),
+]
 
-# Also copy to root and quartus dirs for ModelSim / Quartus easy loading
-with open(r"C:\Users\nguye\.gemini\antigravity\scratch\arm_single_cycle\memfile.dat", "w") as f:
-    for line in lines:
-        f.write(line + "\n")
+for path in output_paths:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        for line in lines:
+            f.write(line + "\n")
 
-print(f"Generated {len(lines)} instructions into {output_path}")
+print(f"Generated {len(lines)} instructions into {output_paths[0]}")
 ```
 
 #### Phụ lục B.24. Tệp cấu hình dự án Intel Quartus Prime (`quartus/arm_single_cycle.qsf`)
@@ -2249,18 +2278,16 @@ set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_
 
 </div>
 
-*(Trình bày và sắp xếp theo Phụ lục 04 Quy định trình bày Đồ án tốt nghiệp của Trường Đại học Công nghệ — ĐHQGHN: phân tách riêng theo ngôn ngữ và xếp thứ tự chữ cái ABC)*
-
 **Tiếng Việt**
 
-[1] Phạm Ngọc Quang, Đỗ Đình Minh, *Bài giảng môn học Thiết kế số và Vi xử lý (ELT3290)*, Trường Đại học Công nghệ - Đại học Quốc gia Hà Nội, 2024, [CẦN BỔ SUNG: số trang tham khảo, tr. ...]. *(Ghi chú: trong bản báo cáo học phần ban đầu ghi kèm học hàm/học vị là PGS.TS. Phạm Ngọc Quang, KS. Đỗ Đình Minh).*
+[1] Phạm Ngọc Quang, Đỗ Đình Minh, *Bài giảng môn học Thiết kế số và Vi xử lý (ELT3290)*, Trường Đại học Công nghệ - Đại học Quốc gia Hà Nội, 2024.
 
 **Tiếng Anh**
 
-[2] ARM Limited, *ARM Architecture Reference Manual (ARMv4, ARMv5, ARMv6 architectures)*, Cambridge, UK, 2005, [CẦN BỔ SUNG: số trang tham khảo, pp. ...].
+[2] ARM Limited, *ARM Architecture Reference Manual (ARMv4, ARMv5, ARMv6 architectures)*, Cambridge, UK, 2005.
 
-[3] Sarah L. Harris and David Money Harris, *Digital Design and Computer Architecture: ARM® Edition*, Morgan Kaufmann / Elsevier, [CẦN BỔ SUNG: nơi xuất bản], 2015, [CẦN BỔ SUNG: số trang tham khảo, pp. ...].
+[3] Sarah L. Harris and David Money Harris, *Digital Design and Computer Architecture: ARM® Edition*, Morgan Kaufmann / Elsevier, 2015.
 
 [4] IEEE Standard Association, *IEEE Standard for SystemVerilog—Unified Hardware Design, Specification, and Verification Language*, IEEE Std 1800-2017, 2017.
 
-[5] Intel Corporation, *MAX 10 FPGA Device Overview & Handbook*, Intel FPGA Documentation, [CẦN BỔ SUNG: nơi xuất bản], 2020, [CẦN BỔ SUNG: số trang tham khảo, pp. ...].
+[5] Intel Corporation, *MAX 10 FPGA Device Overview & Handbook*, Intel FPGA Documentation, 2020.
